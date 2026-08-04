@@ -1,0 +1,6 @@
+{
+  "name": "ValoTactics - Valorant Tactical Board",
+  "description": "Tactical board and strategy playbook for Valorant inspired by Valoplant with real-time collaboration, match replay importer, lineup guide, and community strategies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
